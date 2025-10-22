@@ -26,6 +26,7 @@ const App = () => {
 
 		return;
 	};
+	//comment
 
 	const deleteJob = async (id) => {
 		const res = await fetch(`/api/jobs/${id}`, {
